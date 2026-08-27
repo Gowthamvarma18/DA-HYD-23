@@ -201,7 +201,7 @@ user.verification_badge()
 user.voice_call()
 user.notification()
 '''
-#Muktilevel Inheritance-->level by level
+#Multilevel Inheritance-->level by level
 '''
 class GrandParent:
     .....
